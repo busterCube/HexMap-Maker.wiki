@@ -147,3 +147,23 @@ Variables created with the Create Variable block support the following types:
 |-------|------|-------------|
 | **Read** | 📖 | Read the text content from a Textbox or Label element and store it in a Variable. |
 | **Write** | ✏️ | Write text to a Textbox or Label element. Value can be static text or from a Variable. |
+
+#### Checkboxes
+| Block | Icon | Description |
+|-------|------|-------------|
+| **Get Checkbox State** | ☑️ | Read the checked/unchecked state of a Checkbox element and store it as a Boolean (true/false) in a Variable. |
+| **Set Checkbox State** | ☑️ | Set a Checkbox element to checked or unchecked. State can come from a Static Boolean (True/False) or a Variable. |
+
+#### Sliders
+| Block | Icon | Description |
+|-------|------|-------------|
+| **Get Slider Values** | 🎚️ | Get a slider property value (Base Min, Base Max, Over Max, or Under Min) and store it in a Variable. |
+| **Set Slider Values** | 🎚️ | Set a slider property (Base Min, Base Max, Over Max, or Under Min) from a Static Value, Variable, or Number Entry. The slider is automatically refreshed to reflect the new range. The current value is clamped to the new range. |
+| **Get Current Value** | 🎚️ | Get the current thumb position value of a Slider and store it in a Variable. |
+| **Set Current Value** | 🎚️ | Set the current thumb position value of a Slider. Source can be Static Value, Variable, or Number Entry. The value is clamped to the slider's range and the thumb and number box are updated. |
+
+#### Tables
+| Block | Icon | Description |
+|-------|------|-------------|
+| **Table Lookup Row** | 📋 | Find a row in a Table by matching column value(s). Select a Table, then add one or more lookup conditions. Each condition specifies a Column to Match and a Match Value From source (Last RNG Result, Variable, Number Entry, or Static Value). Multiple conditions use AND logic — all must match. Use the **+ Add Lookup** button to add additional conditions, and the **✕** button to remove one. The matched row number is stored in a Variable (returns -1 if no match is found). Comparison is numeric when both values are numbers, otherwise string comparison. |
+| **Get Table Value** | 📋 | Retrieve a cell value from a Table by row number and column. The Row Number can come from a Static Value, Variable, or Number Entry (typically the variable from a Table Lookup Row). The Column is selected from the table's column headers. The cell value is stored in a Variable. |
