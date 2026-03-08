@@ -30,7 +30,7 @@ This allows the user to save their map and all its contents and settings to a .j
 ## Tools Menu
 
 ### **1. Hex Fill Color**
-This tool allows the user to set a custom color to fill hexes with - Right click on any hex to fill it with the set color, Click and drag to fill hexes that the mouse moves over. Click on the square color picker box to open the color picker menu, RGB, HEX, and HSL are available. 
+This tool allows the user to set a custom color to fill hexes with - Left click on any hex to fill it with the set color, Click and drag to fill hexes that the mouse moves over. Click on the square color picker box to open the color picker menu, RGB, HEX, and HSL are available. 
 
 Palette subsystem - With this the user can set a color in the color picker and click the + button to add the color to the current Palette with a name for future use. Palette's can also be saved and imported.
 
